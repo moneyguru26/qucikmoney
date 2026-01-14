@@ -1,0 +1,2 @@
+# qucikmoney
+earn from online
